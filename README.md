@@ -14,7 +14,7 @@ Estudante de programação, focado em desenvolvimento web e mobile.
 
 ## 🚀 Projetos
 
-- **Vanguarda Museu de Armas: (https://github.com/di0goribeiro)**
+- **Vanguarda Museu de Armas: (https://vanguarda-museu.vercel.app)**
 
 ## 📫 Contacto
 
