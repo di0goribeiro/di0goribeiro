@@ -14,7 +14,7 @@ Estudante de programação, focado em desenvolvimento web e mobile.
 
 ## 🚀 Projetos
 
-- **Vanguarda Museu de Armas: (https://vanguarda-museu.vercel.app)**
+- **Vanguarda Museu de Armas: Ainda em Desenvolvimento... (https://vanguarda-museu.vercel.app)**
 
 ## 📫 Contacto
 
