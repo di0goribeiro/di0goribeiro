@@ -6,7 +6,7 @@ Estudante de programação, focado em desenvolvimento web e mobile.
 
 **Linguagens:** Java · JavaScript · TypeScript · Kotlin · Swift · PHP
 
-**Dados:** SQL 
+**Dados:** SQL, MongoDB
 
 **Web & Mobile:** Node.js · Angular · Ionic
 
